@@ -4,12 +4,12 @@
 <listeners>
 	<listener class-name="com.cognizant.Final_project.ListenerClass"></listener>
 </listeners>  
-<test name="HackathonINBTest" preserve-order="true">
+<test name="HackathonINBTest">
     <classes>
       <class name="com.cognizant.Final_project.SearchBikesINBTest"/>
       <class name="com.cognizant.Final_project.UsedCarsINBTest"/>   
       <class name="com.cognizant.Final_project.LoginINBTest"/>
-    
+ 
     </classes>
-  </test> <!-- Test -->
+	  </test> <!-- Test -->
 </suite> <!-- Suite -->  <!-- ListenerClass , ReportClass-->

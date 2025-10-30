@@ -1,17 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-28T22:03:52 IST" name="Default suite" finished-at="2025-10-28T22:03:52 IST" duration-ms="168">
+  <suite started-at="2025-10-30T12:51:45 IST" name="Suite" finished-at="2025-10-30T12:52:36 IST" duration-ms="51638">
     <groups>
     </groups>
-    <test started-at="2025-10-28T22:03:52 IST" name="Default test" finished-at="2025-10-28T22:03:52 IST" duration-ms="168">
-      <class name="com.cognizant.Final_project.TestExample">
-        <test-method signature="test()[pri:0, instance:com.cognizant.Final_project.TestExample@3eb25e1a]" started-at="2025-10-28T22:03:52 IST" name="test" finished-at="2025-10-28T22:03:52 IST" duration-ms="29" status="PASS">
+    <test started-at="2025-10-30T12:51:45 IST" name="HackathonINBTest" finished-at="2025-10-30T12:52:36 IST" duration-ms="51638">
+      <class name="com.cognizant.Final_project.SearchBikesINBTest">
+        <test-method is-config="true" signature="driverSetUp()[pri:0, instance:com.cognizant.Final_project.SearchBikesINBTest@c0c2f8d]" started-at="2025-10-30T12:51:41 IST" name="driverSetUp" finished-at="2025-10-30T12:51:45 IST" duration-ms="4034" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- test -->
-      </class> <!-- com.cognizant.Final_project.TestExample -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- driverSetUp -->
+        <test-method signature="searchBikes()[pri:1, instance:com.cognizant.Final_project.SearchBikesINBTest@c0c2f8d]" started-at="2025-10-30T12:51:45 IST" name="searchBikes" finished-at="2025-10-30T12:51:49 IST" duration-ms="3771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchBikes -->
+        <test-method signature="hondaBikes()[pri:2, instance:com.cognizant.Final_project.SearchBikesINBTest@c0c2f8d]" started-at="2025-10-30T12:51:49 IST" name="hondaBikes" finished-at="2025-10-30T12:51:50 IST" depends-on-methods="com.cognizant.Final_project.SearchBikesINBTest.searchBikes" duration-ms="1143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hondaBikes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.cognizant.Final_project.SearchBikesINBTest@c0c2f8d]" started-at="2025-10-30T12:52:37 IST" name="tearDown" finished-at="2025-10-30T12:52:41 IST" duration-ms="4467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.cognizant.Final_project.SearchBikesINBTest -->
+      <class name="com.cognizant.Final_project.UsedCarsINBTest">
+        <test-method signature="usedCarss()[pri:3, instance:com.cognizant.Final_project.UsedCarsINBTest@17f7cd29]" started-at="2025-10-30T12:51:50 IST" name="usedCarss" finished-at="2025-10-30T12:51:54 IST" duration-ms="4162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- usedCarss -->
+        <test-method signature="filteringCars()[pri:4, instance:com.cognizant.Final_project.UsedCarsINBTest@17f7cd29]" started-at="2025-10-30T12:51:54 IST" name="filteringCars" finished-at="2025-10-30T12:52:28 IST" depends-on-methods="com.cognizant.Final_project.UsedCarsINBTest.usedCarss" duration-ms="33401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filteringCars -->
+      </class> <!-- com.cognizant.Final_project.UsedCarsINBTest -->
+      <class name="com.cognizant.Final_project.LoginINBTest">
+        <test-method signature="LoginCheck()[pri:5, instance:com.cognizant.Final_project.LoginINBTest@7d8704ef]" started-at="2025-10-30T12:52:28 IST" name="LoginCheck" finished-at="2025-10-30T12:52:36 IST" duration-ms="8805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginCheck -->
+      </class> <!-- com.cognizant.Final_project.LoginINBTest -->
+    </test> <!-- HackathonINBTest -->
+  </suite> <!-- Suite -->
 </testng-results>
